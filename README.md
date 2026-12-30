@@ -5,7 +5,7 @@ Template dan panduan resmi **Website Travel Wisata & Carter Mobil** dari [KiosPa
 ## Demo Langsung & Halaman Produk
 
 - **Demo Interaktif Travel & Carter Mobil:** [https://demo-travel.kiospage.com](https://demo-travel.kiospage.com)
-- **Halaman Produk KiosPage Travel Wisata:** [https://kiospage.com/travel-wisata](https://kiospage.com/travel-wisata)
+- **Halaman Produk KiosPage Travel Wisata:** [https://kiospage.com/demo-travel](https://kiospage.com/demo-travel)
 - **Panduan Cloudflare Pages:** [https://kiospage.pages.dev/website-travel-carter](https://kiospage.pages.dev/website-travel-carter)
 - **Panduan GitHub Pages:** [https://kiospage.github.io/travel-wisata-carter.html](https://kiospage.github.io/travel-wisata-carter.html)
 - **Katalog Hub Vercel:** [https://kiospage.vercel.app/](https://kiospage.vercel.app/)
